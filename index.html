@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#003f7f" />
+    <meta name="description" content="Interactive Kilns & Dryers service menu demo." />
+    <title>Kilns & Dryers | Interactive menu</title>
+    <link rel="preload" href="assets/kiln-hero.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Dalog home">
+        <svg viewBox="0 0 230 58" role="img" aria-label="Dalog">
+          <text x="0" y="47">DALOG</text>
+          <path d="M63 46 79 17l16 29Z" />
+          <circle cx="216" cy="8" r="4" />
+        </svg>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mega-menu" aria-label="Open main menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="mega-menu" id="mega-menu" aria-label="Main navigation">
+        <div>
+          <p>Solutions</p>
+          <a href="#services">Kilns &amp; Dryers</a>
+          <a href="#services">Condition Monitoring</a>
+        </div>
+        <div>
+          <p>Company</p>
+          <a href="#about">About us</a>
+          <a href="mailto:hello@example.com">Contact</a>
+        </div>
+        <a class="mega-cta" href="#services">Explore services <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <svg class="kiln-mark" viewBox="0 0 90 46" aria-hidden="true">
+            <path d="M11 11h51v24H11zM4 8v30M70 8v30M11 16 4 20m7 10-7-4m58-10 8 4m-8 10 8-4M25 11v24m24-24v24" />
+            <circle cx="25" cy="38" r="4" /><circle cx="49" cy="38" r="4" />
+          </svg>
+          <div class="accent-line"><i></i><b></b></div>
+          <h1 id="hero-title">KILNS AND<br />DRYERS</h1>
+        </div>
+      </section>
+
+      <section class="content" id="about">
+        <div class="content-copy">
+          <span class="eyebrow">SMART MAINTENANCE</span>
+          <h2>Keep every rotation<br />under control.</h2>
+          <p>Explore the critical monitoring points of your kiln through the interactive service menu.</p>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span></span> DISCOVER</div>
+      </section>
+    </main>
+
+    <aside class="service-launcher" id="services" aria-label="Kiln services">
+      <ul class="service-list">
+        <li style="--i: 6"><a href="#crank"><span class="service-label">Crank</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 16h8m8 0h8M12 10v12m8-12v12M8 12h16v8H8z" /></svg></span></a></li>
+        <li style="--i: 5"><a href="#creep"><span class="service-label">Creep</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="9"/><path d="M16 3v4m0 18v4M3 16h4m18 0h4"/></svg></span></a></li>
+        <li style="--i: 4"><a href="#hot-bearings"><span class="service-label">Hot Bearings</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M11 21a6 6 0 1 0 10 0V8a5 5 0 0 0-10 0zM16 10v12"/></svg></span></a></li>
+        <li style="--i: 3"><a href="#thrust-roller"><span class="service-label">Thrust Roller Monitoring</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 21h24M7 12h18v9H7zM10 24v3m12-3v3"/></svg></span></a></li>
+        <li style="--i: 2"><a href="#pinion"><span class="service-label">Pinion/Girth Gear</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="12" cy="17" r="7"/><circle cx="23" cy="12" r="5"/><path d="M12 7v3m0 14v3M2 17h3m14 0h3m1-12v2m0 10v2m-7-7h2m10 0h2"/></svg></span></a></li>
+        <li style="--i: 1"><a href="#friction"><span class="service-label">Friction Drive</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="14" r="9"/><circle cx="9" cy="25" r="3"/><circle cx="23" cy="25" r="3"/></svg></span></a></li>
+        <li style="--i: 0"><a href="#axial"><span class="service-label">Axial Balance</span><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 16h24M8 12l-4 4 4 4m16-8 4 4-4 4M12 9v14m8-14v14"/></svg></span></a></li>
+      </ul>
+      <button class="tap-button" type="button" aria-expanded="false" aria-label="Open kiln services">
+        <span class="tap-word">TAP</span>
+        <span class="tap-close" aria-hidden="true"></span>
+      </button>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
